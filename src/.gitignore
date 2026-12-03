@@ -1,0 +1,40 @@
+# secrets
+.env
+
+# generated or downloaded data (never commit paper text)
+data/pdfs/
+data/vector_store/
+data/_test_store/
+export/
+space/
+
+# experiment outputs: keep only the final results and the charts
+results/*
+!results/charts/
+!results/eval_large.jsonl
+!results/eval_small.jsonl
+!results/eval_large_k10.jsonl
+!results/eval_small_k10.jsonl
+!results/memo_small.jsonl
+!results/stream_v2_*.jsonl
+
+# raw drafts and unreviewed copies (the reviewed files are committed)
+data/eval/eval_draft.csv
+data/eval/hard_draft.csv
+data/eval/variants_review.csv
+data/eval/variants.jsonl
+
+# python and editor files
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+.idea/
+
+# scratch and superseded files
+scratch.py
+run_manual.py
+manual_questions.txt
+analyze_router.py
+requirements-lock.txt

@@ -1,0 +1,10 @@
+chromadb==1.5.9
+sentence-transformers
+langchain-community
+langchain-core
+langchain-text-splitters
+pypdf
+openai
+python-dotenv
+numpy
+matplotlib
